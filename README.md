@@ -1,11 +1,16 @@
 # 开始懂了 · 试玩版下载
 
 > 一个关于"分手之后"的 2D 半开放叙事游戏。
-> 16 章总案，已实装 14 章；点哪儿都有回应，微信、台球、夜摊、骑行都是真能玩的东西。
+> 现在这一包是序章到第十七章，场景是铅笔水彩。点下面的按钮会直接下载 zip。
 
-**[⬇ 直接下载（zip，约 310 MB）](https://github.com/anglelove3/fangguoge-demo/releases/latest/download/fangguoge-demo-win64.zip)**
+**[⬇ 直接下载当前版 v1.7.0（zip，约 398 MB）](https://github.com/anglelove3/fangguoge-demo/releases/latest/download/fangguoge-demo-win64.zip)**
 
-Windows 10/11 64 位 · 解压即玩，无需安装 · 无需 Godot
+下载后解压，双击 `fangguoge-demo.exe`。Windows 10/11 64 位，不用装 Godot，也不用装 .NET。
+
+上一版没有撤掉，还是原来的包：
+
+- **[v1.5.0（序章到第十四章，约 309 MB）](https://github.com/anglelove3/fangguoge-demo/releases/download/v1.5.0/fangguoge-demo-win64.zip)**
+- **[v1.4.0](https://github.com/anglelove3/fangguoge-demo/releases/download/v1.4.0/fangguoge-demo-win64.zip)**
 
 **[▶ 看实机演示（B 站，28 分钟）](https://www.bilibili.com/video/BV1ghnE64EoG/)** ｜ [《葛行舟》6 分钟实机](https://www.bilibili.com/video/BV1ghnE64EEu/) ｜ [B 站空间 · 土狗-318](https://space.bilibili.com/411053613)
 
@@ -49,12 +54,13 @@ Windows 10/11 64 位 · 解压即玩，无需安装 · 无需 Godot
 | F3 | 帧耗时叠层（可选） |
 | F12 | 开发者信息面板（可选） |
 
-## 已实装章节
+## 已实装章节（v1.7.0）
 
-序章 · 寄居蟹 · 一千公里 · 天平 · 星月 · 晚安 · 手滑 · 碧蓝蓝天 · 放过自己 · 三点水 · 还想再见 · 置顶 · 十里长亭 · 爱就梭哈
+序章《那首歌》，然后是都行、一千公里、天平、星月、晚安、最近还好吗、来了就行、放过自己、三点水、还想再见、置顶、向南、十里长亭、不算了、那束光、今天天气晴，最后是《后来》。
 
-## 更新日志（最近三次）
+## 更新日志
 
+- **v1.7.0（2026-11-13）**：序章到第十七章。各章场景换成铅笔水彩，常用微信头像换过。第十七章《后来》接在第十六章放晴之后。v1.5.0 和 v1.4.0 的安装包仍留在各自的 Release 里。
 - **v1.5.0（2026-10-19）**：第十四章《爱就梭哈》上线——她第一次来他的学校，校门 / 校园三处闲笔 / 小馆 /
   实验楼下的"你的心跳得好快"三个回答。修了章末卡章号对不上、切章卡顿（后台预载 + 黑屏盖住首帧）、结局页章号错位 32 处。
 - **v1.4.0（2026-10-18）**：台球可认输、胜负给勇气；修复第四/五章无法返回主菜单；
