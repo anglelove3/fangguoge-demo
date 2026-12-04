@@ -3,12 +3,13 @@
 > 一个关于"分手之后"的 2D 半开放叙事游戏。
 > 现在这一包是序章到第十七章，外加约会插章和旅行篇三章（全 22 章），场景是铅笔水彩。点下面的按钮会直接下载 zip。
 
-**[⬇ 直接下载当前版 v1.10.0（zip，约 200 MB）](https://github.com/anglelove3/fangguoge-demo/releases/latest/download/fangguoge-demo-win64.zip)**
+**[⬇ 直接下载当前版 v1.11.0（zip，约 200 MB）](https://github.com/anglelove3/fangguoge-demo/releases/latest/download/fangguoge-demo-win64.zip)**
 
 下载后解压，双击 `fangguoge-demo.exe`。Windows 10/11 64 位，不用装 Godot，也不用装 .NET。
 
 上一版没有撤掉，还是原来的包：
 
+- **[v1.10.0（更好玩）](https://github.com/anglelove3/fangguoge-demo/releases/download/v1.10.0/fangguoge-demo-win64.zip)**
 - **[v1.9.3（润色版）](https://github.com/anglelove3/fangguoge-demo/releases/download/v1.9.3/fangguoge-demo-win64.zip)**
 - **[v1.9.2（润色版）](https://github.com/anglelove3/fangguoge-demo/releases/download/v1.9.2/fangguoge-demo-win64.zip)**
 - **[v1.9.1（润色版）](https://github.com/anglelove3/fangguoge-demo/releases/download/v1.9.1/fangguoge-demo-win64.zip)**
